@@ -18,4 +18,4 @@ Cada mudança: **Ler → Compreender → Planejar → Implementar → Testar →
 - Exemplos devem representar uso real, não apenas aparência.
 
 ## Gate
-Lint/typecheck/testes/build → acessibilidade/QA visual → preview → review → merge/release.
+Execute `npm ci`, `npm run typecheck` e `npm run build` com Node.js 22, como na CI. Para alterações visuais, confira a prévia, a navegação por teclado, o foco visível e a adaptação a telas pequenas. Registre os resultados na PR antes da revisão e da publicação.
