@@ -24,7 +24,7 @@ jobs:
           LAUNCH_DEPLOYMENT_URL: ${{ inputs.deployment_url }}
           LAUNCH_CI_STATE: success
           LAUNCH_DEPLOYMENT_STATE: ${{ inputs.deployment_url && 'validated-url-supplied' || 'unknown' }}
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: launch-evidence-${{ github.sha }}
           path: launch-evidence/
